@@ -213,6 +213,16 @@ a docket line with no document.
 
 They need no network, no browser, and no API key.
 
+## Support
+
+This tool is free and runs on your own machine, against a public court portal it works hard
+to be a good citizen of.
+
+If it saves you time or money, you can [sponsor the work](https://github.com/sponsors/sasha-thecornerspore-dev).
+Sponsorship pays for the code-signing certificates, test hardware and record fees
+behind these tools. It buys no priority support and no influence over the roadmap —
+bug reports and issues get the same attention either way.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). The standalone builds redistribute third-party
